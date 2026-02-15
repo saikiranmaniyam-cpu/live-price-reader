@@ -1,0 +1,450 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Live Price Reader</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body{font-family:Arial,background:#f4f6f8;padding:20px;display:flex;justify-content:center}
+    #container{width:100%;max-width:980px}
+    .card{background:#fff;padding:18px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.06);margin-bottom:12px}
+    .row{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+    input,select{padding:8px;border:1px solid #ddd;border-radius:6px}
+    button{padding:8px 12px;border-radius:6px;border:0;background:#0b6;color:#fff;cursor:pointer}
+    #price{font-size:28px;font-weight:700}
+    #status{color:#333;margin-bottom:8px;display:flex;gap:10px;align-items:center}
+    .status-badge{padding:6px 10px;border-radius:12px;font-weight:600;font-size:13px}
+    .OK{background:#e6ffed;color:#0a7a2a}
+    .MARKET_CLOSED{background:#fff4e6;color:#b36b00}
+    .NO_DATA{background:#ffecec;color:#b30000}
+    .CACHED{background:#eef2ff;color:#1f3bb3}
+    .meta{font-size:13px;color:#444;margin-top:6px}
+    #history{max-height:260px;overflow:auto;margin-top:8px;border-top:1px solid #eee;padding-top:8px}
+    .muted{color:#666;font-size:13px}
+    .hint{font-size:13px;color:#444;margin-top:12px;line-height:1.45}
+    .controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    label.small{font-size:13px;color:#444}
+    .footer-instructions{font-size:13px;color:#333;margin-top:14px;background:#fbfbfb;padding:12px;border-radius:6px;border:1px solid #eee}
+    .small-muted{font-size:12px;color:#666;margin-left:6px}
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div class="card">
+      <h2>Live Price Reader</h2>
+
+      <div class="row controls">
+        <select id="marketType">
+          <option value="stock">Stock (NSE / US)</option>
+          <option value="crypto">Crypto</option>
+          <option value="currency">Currency / FX</option>
+        </select>
+
+        <input id="symbol" placeholder="Examples: TCS.NS, RELIANCE.NS, AAPL, MSFT, BTCUSDT, USDINR" style="min-width:360px" />
+        <button id="subscribe">Subscribe</button>
+        <button id="stop">Stop</button>
+
+        <label class="small"><input id="auto" type="checkbox" checked /> Auto Read</label>
+
+        <!-- Repeat controls -->
+        <label class="small" style="margin-left:8px"><input id="repeatOnce" type="checkbox" /> Repeat Once</label>
+        <label class="small"><input id="repeatContinuous" type="checkbox" /> Repeat Continuously</label>
+
+        <label class="small" style="margin-left:8px">Voice</label>
+        <select id="voiceSelect" style="min-width:180px"></select>
+        <button id="voiceTest" title="Play a short sample">Test Voice</button>
+
+        <label class="small" style="margin-left:8px">Speech Rate</label>
+        <input id="rate" type="range" min="0.5" max="1.4" step="0.05" value="0.95" style="width:140px" />
+        <span id="rateLabel" class="small-muted">0.95</span>
+      </div>
+
+      <div id="status">
+        <div id="statusText">Not subscribed</div>
+        <div id="statusBadge" class="status-badge" style="display:none"></div>
+      </div>
+
+      <div id="price">—</div>
+      <div id="meta" class="meta"></div>
+      <div id="history"></div>
+
+      <div class="hint">
+        <strong>Usage notes</strong><br>
+        • <strong>Indian stocks:</strong> use the NSE suffix <code>.NS</code> (examples: <em>TCS.NS</em>, <em>RELIANCE.NS</em>).<br>
+        • <strong>US stocks:</strong> use the ticker (examples: <em>AAPL</em>, <em>MSFT</em>).<br>
+        • <strong>Crypto:</strong> use exchange pair tickers (examples: <em>BTCUSDT</em>, <em>BNBUSDT</em>). The app reads only the numeric amount for crypto (including decimals).<br>
+        • <strong>FX / Money market:</strong> use pairs like <em>USDINR</em> or <em>USD/INR</em>. The app uses the latest published FX rate and will show the most recent available value even when markets are closed.<br>
+        • <strong>Repeat Once:</strong> when enabled each spoken message will be spoken one additional time (two total).<br>
+        • <strong>Repeat Continuously:</strong> when enabled the last spoken message will be repeated continuously until you stop or a new message arrives. If both repeat options are checked, continuous takes precedence.<br>
+        • <strong>Speech:</strong> choose a voice from the dropdown and set the speech rate slider to slow down or speed up reading.
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+  // ---------- Config ----------
+  const wsHost = (location.hostname === 'localhost' || location.hostname === '127.0.0.1') ? 'ws://localhost:3000' : (location.protocol === 'https:' ? 'wss://' + location.host : 'ws://' + location.host);
+
+  // ---------- Session id ----------
+  function makeId(n=12){ return Math.random().toString(36).slice(2,2+n); }
+  let sessionId = localStorage.getItem('lp_session_id');
+  if (!sessionId) { sessionId = 's_' + makeId(12); localStorage.setItem('lp_session_id', sessionId); }
+
+  // ---------- DOM refs ----------
+  const marketTypeEl = document.getElementById('marketType');
+  const symbolInput = document.getElementById('symbol');
+  const statusText = document.getElementById('statusText');
+  const statusBadge = document.getElementById('statusBadge');
+  const priceEl = document.getElementById('price');
+  const metaEl = document.getElementById('meta');
+  const historyEl = document.getElementById('history');
+  const auto = document.getElementById('auto');
+  const voiceSelect = document.getElementById('voiceSelect');
+  const voiceTestBtn = document.getElementById('voiceTest');
+  const rateInput = document.getElementById('rate');
+  const rateLabel = document.getElementById('rateLabel');
+  const repeatOnceCheckbox = document.getElementById('repeatOnce');
+  const repeatContinuousCheckbox = document.getElementById('repeatContinuous');
+
+  // ---------- Repeat state ----------
+  let currentRepeatMsg = null;
+  let continuousRepeatActive = false;
+
+  // ---------- Voice selection ----------
+  const VOICE_PREF_KEY = 'lp_voice_pref';
+  function populateVoiceOptions() {
+    const voices = speechSynthesis.getVoices() || [];
+    const prefs = [
+      { value: 'default', label: 'Default (browser)' },
+      { value: 'female', label: 'Female (best match)' },
+      { value: 'male', label: 'Male (best match)' },
+      { value: 'child', label: 'Child (best match)' }
+    ];
+    voiceSelect.innerHTML = '';
+    prefs.forEach(p => {
+      const opt = document.createElement('option');
+      opt.value = p.value;
+      opt.textContent = p.label;
+      voiceSelect.appendChild(opt);
+    });
+    const sep = document.createElement('option');
+    sep.disabled = true;
+    sep.textContent = '──────── Available voices ────────';
+    voiceSelect.appendChild(sep);
+    voices.forEach(v => {
+      const opt = document.createElement('option');
+      opt.value = 'voice:' + v.name;
+      opt.textContent = `${v.name} (${v.lang})`;
+      voiceSelect.appendChild(opt);
+    });
+    const saved = localStorage.getItem(VOICE_PREF_KEY) || 'default';
+    const found = Array.from(voiceSelect.options).some(o => o.value === saved);
+    voiceSelect.value = found ? saved : 'default';
+  }
+  function pickVoiceByPref(pref) {
+    const voices = speechSynthesis.getVoices() || [];
+    if (!pref || pref === 'default') return null;
+    if (pref.startsWith('voice:')) {
+      const name = pref.slice(6);
+      return voices.find(v => v.name === name) || null;
+    }
+    const token = pref.toLowerCase();
+    const genderKeywords = {
+      female: ['female','woman','samantha','zira','amy','kanya','alloy'],
+      male: ['male','man','david','john','alex','matthew','rishi'],
+      child: ['child','kid','young','boy','girl']
+    };
+    const keywords = genderKeywords[token] || [];
+    for (const k of keywords) {
+      const v = voices.find(v => v.name && v.name.toLowerCase().includes(k));
+      if (v) return v;
+    }
+    const defaultLang = (navigator.language || 'en-US').toLowerCase();
+    const langMatch = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(defaultLang.split('-')[0]));
+    if (langMatch) return langMatch;
+    return voices[0] || null;
+  }
+  voiceSelect.addEventListener('change', () => localStorage.setItem(VOICE_PREF_KEY, voiceSelect.value));
+  voiceTestBtn.addEventListener('click', () => {
+    const pref = localStorage.getItem(VOICE_PREF_KEY) || 'default';
+    const voice = pickVoiceByPref(pref);
+    const utter = new SpeechSynthesisUtterance('Voice test. The sample amount is sixty eight thousand four hundred eighty nine point six one.');
+    if (voice) utter.voice = voice;
+    utter.lang = voice && voice.lang ? voice.lang : (navigator.language || 'en-IN');
+    utter.rate = Number(localStorage.getItem('lp_rate') || rateInput.value || 0.95);
+    speechSynthesis.cancel();
+    speechSynthesis.speak(utter);
+  });
+  if (typeof speechSynthesis !== 'undefined') {
+    populateVoiceOptions();
+    speechSynthesis.onvoiceschanged = populateVoiceOptions;
+  }
+
+  // restore rate
+  rateInput.addEventListener('input', () => {
+    rateLabel.textContent = rateInput.value;
+    localStorage.setItem('lp_rate', rateInput.value);
+  });
+  rateLabel.textContent = rateInput.value;
+  if (localStorage.getItem('lp_rate')) {
+    rateInput.value = localStorage.getItem('lp_rate');
+    rateLabel.textContent = rateInput.value;
+  }
+
+  // ---------- UI helpers ----------
+  function setStatusBadge(code, text){
+    if (!code) { statusBadge.style.display='none'; statusText.textContent = text || ''; return; }
+    statusBadge.className = 'status-badge ' + (code === 'OK' ? 'OK' : (code === 'MARKET_CLOSED' ? 'MARKET_CLOSED' : (code === 'NO_DATA' ? 'NO_DATA' : (code.includes('CACHED') ? 'CACHED' : ''))));
+    statusBadge.textContent = code;
+    statusBadge.style.display = 'inline-block';
+    statusText.textContent = text || code;
+  }
+
+  // auto-uppercase for stock/currency input
+  symbolInput.addEventListener('input', () => {
+    const mt = marketTypeEl.value;
+    if (mt === 'stock' || mt === 'currency') {
+      const pos = symbolInput.selectionStart;
+      symbolInput.value = symbolInput.value.toUpperCase();
+      symbolInput.setSelectionRange(pos, pos);
+    }
+  });
+
+  // ---------- WebSocket ----------
+  let ws = null;
+  function connectWS(){
+    if (ws && (ws.readyState === WebSocket.OPEN || ws.readyState === WebSocket.CONNECTING)) return;
+    ws = new WebSocket(wsHost);
+    window.ws = ws;
+    ws.onopen = ()=> console.log('WS open');
+    ws.onmessage = (ev)=> handleWsMessage(ev);
+    ws.onclose = ()=> console.log('WS closed');
+    ws.onerror = (e)=> console.warn('WS error', e);
+  }
+
+  // Format numeric string for TTS: preserve decimals, remove thousands separators
+  function numericStringForTTS(value) {
+    if (value === null || value === undefined) return '';
+    const s = (typeof value === 'string') ? value : String(value);
+    return s.replace(/,/g, '');
+  }
+
+  // Cancel any active repeating behavior
+  function cancelRepeats() {
+    continuousRepeatActive = false;
+    currentRepeatMsg = null;
+    speechSynthesis.cancel();
+  }
+
+  function speakTextForMessage(msg) {
+    // Determine repeat mode (continuous takes precedence)
+    const continuous = repeatContinuousCheckbox.checked;
+    const repeatOnce = !continuous && repeatOnceCheckbox.checked;
+
+    // Prepare utterance text
+    const pref = localStorage.getItem(VOICE_PREF_KEY) || 'default';
+    const chosenVoice = pickVoiceByPref(pref);
+    const rate = Number(localStorage.getItem('lp_rate') || rateInput.value || 0.95);
+
+    let utterText;
+    if (msg.marketState && String(msg.marketState).toUpperCase() === 'CRYPTO') {
+      utterText = numericStringForTTS(msg.price);
+    } else {
+      const decimals = (String(msg.price).includes('.') ? Math.min(8, String(msg.price).split('.')[1].length) : 2);
+      const displayPrice = Number(msg.price);
+      const priceStr = Number.isFinite(displayPrice)
+        ? displayPrice.toLocaleString('en-IN', {minimumFractionDigits: decimals, maximumFractionDigits: 8})
+        : String(msg.price);
+      utterText = `${msg.symbol} ${priceStr}`;
+    }
+
+    // Stop any previous repeating when a new message arrives
+    cancelRepeats();
+
+    // Create and speak utterance
+    const speakOnce = () => {
+      const u = new SpeechSynthesisUtterance(utterText);
+      if (chosenVoice) u.voice = chosenVoice;
+      u.lang = chosenVoice && chosenVoice.lang ? chosenVoice.lang : (navigator.language || 'en-IN');
+      u.rate = rate;
+      u.pitch = 1.0;
+
+      u.onend = () => {
+        if (continuous && continuousRepeatActive && currentRepeatMsg === msg) {
+          setTimeout(() => {
+            if (continuous && continuousRepeatActive && auto.checked) {
+              const uLoop = new SpeechSynthesisUtterance(utterText);
+              if (chosenVoice) uLoop.voice = chosenVoice;
+              uLoop.lang = chosenVoice && chosenVoice.lang ? chosenVoice.lang : (navigator.language || 'en-IN');
+              uLoop.rate = rate;
+              uLoop.pitch = 1.0;
+              uLoop.onend = u.onend;
+              speechSynthesis.speak(uLoop);
+            }
+          }, 250);
+        }
+      };
+
+      speechSynthesis.speak(u);
+    };
+
+    if (repeatOnce) {
+      const u1 = new SpeechSynthesisUtterance(utterText);
+      if (chosenVoice) u1.voice = chosenVoice;
+      u1.lang = chosenVoice && chosenVoice.lang ? chosenVoice.lang : (navigator.language || 'en-IN');
+      u1.rate = rate;
+      u1.pitch = 1.0;
+      u1.onend = () => {
+        const u2 = new SpeechSynthesisUtterance(utterText);
+        if (chosenVoice) u2.voice = chosenVoice;
+        u2.lang = chosenVoice && chosenVoice.lang ? chosenVoice.lang : (navigator.language || 'en-IN');
+        u2.rate = rate;
+        u2.pitch = 1.0;
+        speechSynthesis.speak(u2);
+      };
+      speechSynthesis.speak(u1);
+      currentRepeatMsg = msg;
+      continuousRepeatActive = false;
+      return;
+    }
+
+    if (continuous) {
+      continuousRepeatActive = true;
+      currentRepeatMsg = msg;
+      const u = new SpeechSynthesisUtterance(utterText);
+      if (chosenVoice) u.voice = chosenVoice;
+      u.lang = chosenVoice && chosenVoice.lang ? chosenVoice.lang : (navigator.language || 'en-IN');
+      u.rate = rate;
+      u.pitch = 1.0;
+      u.onend = () => {
+        if (continuous && continuousRepeatActive && currentRepeatMsg === msg && auto.checked) {
+          setTimeout(() => {
+            const uLoop = new SpeechSynthesisUtterance(utterText);
+            if (chosenVoice) uLoop.voice = chosenVoice;
+            uLoop.lang = chosenVoice && chosenVoice.lang ? chosenVoice.lang : (navigator.language || 'en-IN');
+            uLoop.rate = rate;
+            uLoop.pitch = 1.0;
+            uLoop.onend = u.onend;
+            speechSynthesis.speak(uLoop);
+          }, 250);
+        }
+      };
+      speechSynthesis.speak(u);
+      return;
+    }
+
+    currentRepeatMsg = msg;
+    continuousRepeatActive = false;
+    speakOnce();
+  }
+
+  function handleWsMessage(ev){
+    try {
+      const msg = JSON.parse(ev.data);
+      if (msg.type === 'subscribed') {
+        setStatusBadge(null, 'Subscribed ' + msg.symbol);
+        metaEl.textContent = msg.marketState ? `Market: ${msg.marketState}` : '';
+      }
+      if (msg.type === 'unsubscribed') {
+        setStatusBadge(null, 'Unsubscribed');
+        metaEl.textContent = '';
+      }
+      if (msg.type === 'error') {
+        setStatusBadge('NO_DATA', msg.error || 'Error');
+      }
+      if (msg.type === 'price') {
+        const priceRaw = msg.price;
+        const time = msg.ts ? new Date(msg.ts) : new Date();
+        const decimals = (String(priceRaw).includes('.') ? Math.min(8, String(priceRaw).split('.')[1].length) : 2);
+        const numericVal = Number(priceRaw);
+        priceEl.textContent = `${msg.symbol}  ${Number.isFinite(numericVal) ? numericVal.toLocaleString('en-IN', {minimumFractionDigits: decimals, maximumFractionDigits: 8}) : priceRaw}`;
+        metaEl.textContent = `As of: ${time.toLocaleString()} ${msg.marketState ? ' | Market: ' + msg.marketState : ''}`;
+        const p = document.createElement('div');
+        p.textContent = `${time.toLocaleTimeString()}  ${msg.symbol} ${priceRaw}`;
+        historyEl.prepend(p);
+
+        const status = msg.status || (msg.marketState && msg.marketState.toUpperCase().includes('CLOSED') ? 'MARKET_CLOSED' : 'OK');
+        setStatusBadge(status, status === 'OK' ? 'Live / Last price' : (status === 'MARKET_CLOSED' ? 'Market closed — last available price' : status));
+
+        if (auto.checked) speakTextForMessage(msg);
+      }
+    } catch(e) { console.warn('ws parse', e); }
+  }
+
+  // ---------- Logging helper (anonymous) ----------
+  async function logEvent(eventType, marketType, symbol, meta){
+    try {
+      await fetch('/api/log', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({
+          session_id: sessionId,
+          event_type: eventType,
+          market_type: marketType || null,
+          symbol: symbol || null,
+          meta: meta || null,
+          ts: Date.now()
+        })
+      });
+    } catch (e) { console.warn('log failed', e); }
+  }
+
+  // ---------- Subscribe / Stop handlers ----------
+  document.getElementById('subscribe').onclick = async ()=> {
+    const marketType = marketTypeEl.value;
+    let symbol = symbolInput.value.trim();
+    if (!symbol) { setStatusBadge('NO_DATA','Enter symbol'); return; }
+    if (marketType === 'stock' || marketType === 'currency') symbol = symbol.toUpperCase();
+    const symbols = symbol.split(',').map(s => s.trim()).filter(Boolean);
+    connectWS();
+    symbols.forEach(sym => {
+      try { ws.send(JSON.stringify({ type:'subscribe', marketType, symbol: sym })); }
+      catch(e){ console.warn('ws send failed', e); }
+    });
+
+    try {
+      for (const sym of symbols) {
+        const res = await fetch(`/api/last-price?symbol=${encodeURIComponent(sym)}`);
+        const j = await res.json();
+        if (j && j.found) {
+          handleWsMessage({ data: JSON.stringify({ type:'price', symbol: j.symbol, price: j.price, marketState: j.marketState, ts: j.ts, status: j.status || (j.marketState && j.marketState.toUpperCase().includes('CLOSED') ? 'MARKET_CLOSED' : 'CACHED') }) });
+        }
+      }
+    } catch(e){ console.warn('immediate last-price fetch failed', e); }
+
+    logEvent('subscribe', marketType, symbol, { page: location.pathname });
+    setStatusBadge(null, 'Subscribed: ' + symbols.join(', '));
+  };
+
+  document.getElementById('stop').onclick = ()=> {
+    connectWS();
+    try { ws.send(JSON.stringify({ type:'unsubscribe' })); } catch(e){ console.warn('ws send failed', e); }
+    logEvent('stop', null, null, { page: location.pathname });
+    setStatusBadge(null, 'Unsubscribed');
+    cancelRepeats();
+    repeatOnceCheckbox.checked = false;
+    repeatContinuousCheckbox.checked = false;
+    speechSynthesis.cancel();
+  };
+
+  // Repeat checkbox interactions
+  repeatContinuousCheckbox.addEventListener('change', () => {
+    if (repeatContinuousCheckbox.checked) {
+      repeatOnceCheckbox.checked = false;
+    }
+  });
+  repeatOnceCheckbox.addEventListener('change', () => {
+    if (repeatOnceCheckbox.checked) {
+      repeatContinuousCheckbox.checked = false;
+    }
+  });
+
+  setInterval(()=> {
+    if (!ws || ws.readyState === WebSocket.CLOSED) connectWS();
+  }, 5000);
+
+  connectWS();
+  </script>
+</body>
+</html>

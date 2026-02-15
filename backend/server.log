@@ -1,0 +1,412 @@
+node:events:485
+      throw er; // Unhandled 'error' event
+      ^
+
+Errorclient disconnected o1eu53w
+client connected 1st2o6q
+client disconnected 1st2o6q
+client connected mgdz379
+client mgdz379 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 615.36000000
+provider=Binance symbol= BNBUSDT price= 615.39000000
+client mgdz379 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 615.39000000
+provider=Binance symbol= BNBUSDT price= 615.35000000
+provider=Binance symbol= BNBUSDT price= 615.34000000
+client mgdz379 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 615.34000000
+provider=Binance symbol= BNBUSDT price= 615.33000000
+client mgdz379 subscribed stock TCS.NS
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 615.33000000
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+client mgdz379 subscribed stock TCS.NS
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 615.56000000
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 615.31000000
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 614.95000000
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 614.66000000
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 614.46000000
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+client disconnected mgdz379
+client connected ltow2nu
+client ltow2nu subscribed crypto BTCUSDT
+provider=Binance symbol= BTCUSDT price= 68890.48000000
+provider=Binance symbol= BTCUSDT price= 68891.39000000
+provider=Binance symbol= BTCUSDT price= 68891.39000000
+client ltow2nu unsubscribed
+client disconnected ltow2nu
+client connected ucgxnrj
+client disconnected ucgxnrj
+client connected 8pyjevk
+client disconnected 8pyjevk
+client connected b2wttxf
+client disconnected b2wttxf
+client connected unfg8uu
+client unfg8uu subscribed crypto BTCUSDT
+provider=Binance symbol= BTCUSDT price= 68993.52000000
+provider=Binance symbol= BTCUSDT price= 68993.51000000
+client unfg8uu subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.10000000
+client unfg8uu subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.17000000
+provider=Binance symbol= BTCUSDT price= 68999.99000000
+provider=Binance symbol= BNBUSDT price= 616.17000000
+provider=Binance symbol= BTCUSDT price= 68996.55000000
+provider=Binance symbol= BNBUSDT price= 616.16000000
+client unfg8uu subscribed stock AAPL
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+provider=Binance symbol= BTCUSDT price= 69015.54000000
+provider=Binance symbol= BNBUSDT price= 616.34000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+client unfg8uu subscribed stock AAPL
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+provider=Binance symbol= BTCUSDT price= 69025.45000000
+provider=Binance symbol= BNBUSDT price= 616.34000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+provider=Binance symbol= BTCUSDT price= 69003.78000000
+provider=Binance symbol= BNBUSDT price= 616.21000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+provider=Binance symbol= BTCUSDT price= 68989.52000000
+provider=Binance symbol= BNBUSDT price= 616.12000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+client unfg8uu subscribed stock TCS.NS
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+client unfg8uu unsubscribed
+client disconnected unfg8uu
+client connected 1ny9r7w
+client disconnected 1ny9r7w
+client connected 1ezfw74
+client disconnected 1ezfw74
+client connected y2bk503
+client y2bk503 subscribed stock AAPL
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+client y2bk503 subscribed stock TCS.NS
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+client y2bk503 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.52000000
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 616.52000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 616.66000000
+client y2bk503 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.55000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 616.47000000
+client y2bk503 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.48000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 616.48000000
+client y2bk503 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.48000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+client y2bk503 subscribed crypto BNBUSDT
+google finance extraction failed for AAPL
+provider=Binance symbol= BNBUSDT price= 616.48000000
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=Binance symbol= BNBUSDT price= 616.39000000
+client y2bk503 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.37000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=AlphaVantage symbol= TCS.BSE price= 2692.1499
+provider=Binance symbol= BNBUSDT price= 616.35000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=CACHE symbol= TCS.BSE price= 2692.1499
+provider=Binance symbol= BNBUSDT price= 616.55000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=CACHE symbol= TCS.BSE price= 2692.1499
+provider=Binance symbol= BNBUSDT price= 616.42000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=AlphaVantage symbol= TCS.BSE price= 2692.1499
+provider=Binance symbol= BNBUSDT price= 616.40000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=CACHE symbol= TCS.BSE price= 2692.1499
+provider=Binance symbol= BNBUSDT price= 616.17000000
+yahoo no result for AAPL raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for AAPL.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for AAPL
+provider=AlphaVantage symbol= AAPL price= 255.7800
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=CACHE symbol= TCS.BSE price= 2692.1499
+provider=Binance symbol= BNBUSDT price= 616.26000000
+client y2bk503 unsubscribed
+client disconnected y2bk503
+client connected cq0f7re
+client disconnected cq0f7re
+client connected d4w718u
+client disconnected d4w718u
+client connected sb3aso6
+client sb3aso6 subscribed crypto BTCUSDT
+provider=Binance symbol= BTCUSDT price= 69062.72000000
+client sb3aso6 subscribed crypto BTCUSDT
+provider=Binance symbol= BTCUSDT price= 69073.57000000
+provider=Binance symbol= BTCUSDT price= 69075.94000000
+client sb3aso6 unsubscribed
+client sb3aso6 subscribed crypto BTCUSDT
+provider=Binance symbol= BTCUSDT price= 69055.21000000
+provider=Binance symbol= BTCUSDT price= 69055.21000000
+client sb3aso6 subscribed crypto BTCUSDT
+provider=Binance symbol= BTCUSDT price= 69017.27000000
+provider=Binance symbol= BTCUSDT price= 69017.26000000
+client sb3aso6 unsubscribed
+client sb3aso6 subscribed stock TCS.NS
+yahoo no result for TCS.NS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS.BSE raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+yahoo no result for TCS raw response snippet: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"User is unable to access this feature - https://bit.ly/yahoo-finance-api-feedback"}}}
+google finance extraction failed for TCS.NS
+AlphaVantage no quote for TCS.NS {}
+AlphaVantage no quote for TCS.BSE {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+AlphaVantage no quote for TCS {"Information":"Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-se
+provider=CACHE symbol= TCS.BSE price= 2692.1499
+client sb3aso6 unsubscribed
+client sb3aso6 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.48000000
+provider=Binance symbol= BNBUSDT price= 616.47000000
+provider=Binance symbol= BNBUSDT price= 616.19000000
+client sb3aso6 unsubscribed
+client sb3aso6 unsubscribed
+client sb3aso6 subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 616.10000000
+provider=Binance symbol= BNBUSDT price= 616.11000000
+provider=Binance symbol= BNBUSDT price= 616.06000000
+provider=Binance symbol= BNBUSDT price= 615.80000000
+provider=Binance symbol= BNBUSDT price= 615.80000000
+provider=Binance symbol= BNBUSDT price= 615.89000000
+client sb3aso6 unsubscribed
+client disconnected sb3aso6
+client connected qmc59eo
+client disconnected qmc59eo
+client connected 7havhwo
+client 7havhwo subscribed crypto BNBUSDT
+provider=Binance symbol= BNBUSDT price= 614.29000000
+provider=Binance symbol= BNBUSDT price= 614.35000000
+provider=Binance symbol= BNBUSDT price= 614.26000000
+provider=Binance symbol= BNBUSDT price= 614.00000000
+provider=Binance symbol= BNBUSDT price= 613.98000000
+provider=Binance symbol= BNBUSDT price= 613.91000000
+client 7havhwo unsubscribed
